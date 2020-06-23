@@ -42,3 +42,33 @@ This grant adds the concept of a code_verifier to the Authorization Code Grant. 
 The Auth0 Single Page App SDK provides high-level API for implementing Authorization Code Grant with PKCE in single page applications.
 
 For more information on how this flow works and how to implement it, refer to Authorization Code Flow with Proof Key for Code Exchange (PKCE).
+
+**Implicit Grant**
+In this case, instead of getting an authorization code that needs to be exchanged for an Access Token, the Application directly retrieves an Access Token. On the plus side, this is more efficient since it reduces the number of round trips required to get an Access Token. However, a security consideration is that the Access Token is exposed on the client side. Also, note that this flow does not return a Refresh Token because the browser cannot keep it private.
+
+For more information on how this flow works and how to implement it, refer to Implicit Flow.
+
+https://agilie.com/en/blog/reasons-to-use-auth0-for-authentication-in-your-application
+
+https://hackernoon.com/authentication-as-a-service-an-honest-review-of-auth0-315277abcba1
+
+https://agilie.com/en/blog/articles
+
+https://agilie.com/en/blog/how-to-make-a-time-management-and-productivity-platform
+
+https://www.youtube.com/watch?v=eYguyKO0vTo
+
+https://github.com/sagarmal624/Spring-boot-integration-with-auth0
+
+https://auth0.com/docs/users
+
+https://auth0.com/docs/
+
+https://auth0.com/docs/users/search/v3
+
+https://auth0.com/docs/users/search/v3/get-users-endpoin
+
+https://auth0.com/blog/
+
+https://auth0.com/blog/everything-you-wanted-to-know-about-oauth-2-but-were-too-afraid-to-ask/
+https://www.baeldung.com/maven-wrapper
